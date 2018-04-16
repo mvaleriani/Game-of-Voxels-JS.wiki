@@ -31,6 +31,7 @@ p5.js is how I'll be rendering voxels within the window. Specifically altering t
 
 The data structure I've chosen to implement the game's grid with is known as a quadtree. Here are the other options I considered: 
     * 2-D Array: A fallback, but lookup-time and iteration is a bit slow, especially if I'll be rendering this in 3-D
+
     * [Hashlife](https://en.wikipedia.org/wiki/Hashlife): supposedly reduces lookup time drastically by combining a hashmap with a quadtree. Extremely interesting, but may be outside the scope of this project's allotted time. 
 
 ## Wireframes
