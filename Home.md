@@ -25,7 +25,7 @@ Welcome to the Game-of-Voxels-JS wiki!
 p5.js is how I'll be rendering voxels within the window. Specifically altering the box() API to match the state of Conway's Game. I chose this framework over [https://threejs.org/](three.js) because of it's low learning curve. It also seemed more robust than any other voxel Javascript frameworks available.
 
 * https://en.wikipedia.org/wiki/Quadtree
-
+![Quadtree Ex](http://www.i-programmer.info/images/stories/Core/Theory/QuadTrees/Tree3D.png)
 The data structure I've chosen to implement the game's grid with is known as a quadtree. Here are the other options I considered: 
     * 2-D Array: A fallback, but lookup-time and iteration is a bit slow, especially if I'll be rendering this in 3-D
     * [Hashlife](https://en.wikipedia.org/wiki/Hashlife): supposedly reduces lookup time drastically by combining a hashmap with a quadtree. Extremely interesting, but may be outside the scope of this project's allotted time. 
@@ -36,7 +36,6 @@ The data structure I've chosen to implement the game's grid with is known as a q
 ### Work accomplished over the weekend:
 * Researched Conway's Game of Life and its algorithm 
 * Researched the appropriate data structure with which to implement the Game ([Quadtree](http://www.i-programmer.info/programming/theory/1679-quadtrees-and-octrees.html))
-![Quadtree Ex](http://www.i-programmer.info/images/stories/Core/Theory/QuadTrees/Tree3D.png)
 * Researched the appropriate voxel rendering engine ([p5.js](https://p5js.org/))
 * Familiarized myself with the p5 framework
 
