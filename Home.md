@@ -17,6 +17,8 @@ Welcome to the Game-of-Voxels-JS wiki!
 
 ### Isometric view of the game field (user can also rotate camera)
 ![Isometric Projection](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Axonometric_projection.svg/1200px-Axonometric_projection.svg.png)
+* The x, y and z cube axes will be oriented 120° to each other
+* Simulates a combination of a top-down perspective and a fully-3D perspective
 
 
 ## Technologies
