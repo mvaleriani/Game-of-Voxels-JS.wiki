@@ -16,7 +16,8 @@ Welcome to the Game-of-Voxels-JS wiki!
     4. Any dead cell with exactly three live neighbors becomes a living cell.
 
 ### Isometric view of the game field (user can also rotate camera)
-![Isometric Projection](https://en.wikipedia.org/wiki/Isometric_projection#/media/File:Axonometric_projection.svg)
+![Isometric Projection](https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Axonometric_projection.svg/1200px-Axonometric_projection.svg.png)
+
 
 ## Technologies
 * https://p5js.org/reference/#/p5/box
