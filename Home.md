@@ -20,6 +20,7 @@ Welcome to the Game-of-Voxels-JS wiki!
 
 ## Technologies
 * https://p5js.org/reference/#/p5/box
+
 p5.js is how I'll be rendering voxels within the window. Specifically altering the box() API to match the state of Conway's Game. I chose this framework over [https://threejs.org/](three.js) because of it's low learning curve. It also seemed more robust than any other voxel Javascript frameworks available.
 
 * https://en.wikipedia.org/wiki/Quadtree
