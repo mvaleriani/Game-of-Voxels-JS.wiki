@@ -38,7 +38,7 @@ The data structure I've chosen to implement the game's grid with is known as a q
 ## Wireframes
 ![voxels](https://i.imgur.com/RAJQLie.png)
 
-![wireframe](https://imgur.com/87Xi2RK)
+![wireframe](https://i.imgur.com/87Xi2RK.png)
 
 ### Work accomplished over the weekend:
 * Researched Conway's Game of Life and its algorithm 
